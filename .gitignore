@@ -1,0 +1,22 @@
+# Dataset files and database
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Jupyter
+.ipython/
+
+# Environment files
+.env
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
