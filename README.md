@@ -66,16 +66,33 @@ Raw and processed datasets are excluded from this repository. Download the origi
 
 ## Interactive Dashboard
 
-The Streamlit dashboard provides:
-- Executive overview and key performance indicators
-- Monthly sales and order trends
-- Product category performance
-- Customer purchasing behaviour
-- Geographic sales distribution
-- Payment method analysis
-- Delivery performance and customer reviews
+The interactive Streamlit dashboard provides a comprehensive view of e-commerce business performance, with a global date filter to explore different purchase periods.
 
-A global date filter allows users to explore different purchase periods.
+### Dashboard Screenshots
+
+**1. Executive Overview — KPIs and Monthly Sales**
+
+![Executive Overview](images/executive_overview.png)
+
+**2. Product Category Performance**
+
+![Product Category Performance](images/product_categories.png)
+
+**3. Customer Purchasing Behaviour**
+
+![Customer Purchasing Behaviour](images/customer_behaviour.png)
+
+**4. Customer Geographic Distribution**
+
+![Customer Geographic Distribution](images/customer_geography.png)
+
+**5. Payment Behaviour**
+
+![Payment Behaviour](images/payment_behaviour.png)
+
+**6. Delivery Performance and Customer Satisfaction**
+
+![Delivery Performance and Customer Satisfaction](images/delivery_satisfaction.png)
 
 ## Running the Project
 
