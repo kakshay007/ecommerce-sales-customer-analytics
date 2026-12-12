@@ -169,3 +169,16 @@ To explore the report, download the `.pbix` file and open it using [Microsoft Po
 
 The report uses a relational data model, DAX measures, calculated columns, and synchronized date slicers to support interactive analysis.
 
+### Dashboard Preview
+
+#### 1. Executive Overview
+![Executive Overview](powerbi/executive_overview.png)
+
+#### 2. Sales & Product Performance
+![Sales & Product Performance](powerbi/sales_product_performance.png)
+
+#### 3. Customer Analytics
+![Customer Analytics](powerbi/customer_analytics.png)
+
+#### 4. Payment & Delivery Performance
+![Payment & Delivery Performance](powerbi/payment_delivery_performance.png)
