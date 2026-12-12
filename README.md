@@ -18,8 +18,9 @@ The project covers:
 - Python
 - Pandas and NumPy
 - Matplotlib and Seaborn
-- SQLite and SQL
-- Streamlit
+- SQL & SQLite
+- Streamlit & plotly
+- Power BI & DAX
 - Plotly
 - Jupyter Notebook
 
@@ -99,7 +100,7 @@ The interactive Streamlit dashboard provides a comprehensive view of e-commerce 
 ### 1. Clone the repository
 
 \`\`\`bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/kakshay007/ecommerce-sales-customer-analytics.git
 cd ecommerce-sales-customer-analytics
 \`\`\`
 
