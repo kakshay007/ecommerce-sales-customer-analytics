@@ -150,3 +150,22 @@ streamlit run dashboard/app.py
 
 Brazilian E-Commerce Public Dataset by Olist, available on Kaggle.
 
+---
+
+## Power BI Dashboard
+
+An interactive four-page Power BI report providing insights into sales performance, customer behaviour, payment patterns, and delivery operations.
+
+**[Download Power BI Dashboard (.pbix)](Olist_Sales_Customer_Analytics.pbix)**
+
+To explore the report, download the `.pbix` file and open it using [Microsoft Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop).
+
+### Report Pages
+
+1. **Executive Overview** – Key business KPIs, monthly payment trends, top product categories, and payment methods.
+2. **Sales & Product Performance** – Product category revenue, monthly revenue trends, average item price, and order volume.
+3. **Customer Analytics** – Customer distribution across states, repeat customer metrics, and order status.
+4. **Payment & Delivery Performance** – Payment methods, order status, customer review distribution, and delivery performance analysis.
+
+The report uses a relational data model, DAX measures, calculated columns, and synchronized date slicers to support interactive analysis.
+
