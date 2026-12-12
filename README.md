@@ -26,7 +26,7 @@ The project covers:
 
 ## Project Structure
 
-\`\`\`text
+```text
 ecommerce-sales-customer-analytics/
 ├── notebooks/
 │   ├── 01_dataset_understanding.ipynb
@@ -45,7 +45,7 @@ ecommerce-sales-customer-analytics/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
-\`\`\`
+```
 
 ## Dataset
 
